@@ -91,33 +91,6 @@
     "rule": "batch_rule_base"
   },
   {
-    "lot": "lo4",
-    "flag": true,
-    "type": "L-SIZE",
-    "evidence": {
-      "median_lwh_car": [
-        3.54,
-        1.486,
-        1.274
-      ],
-      "in_table_car": 0.644,
-      "n_car": 135,
-      "car_ref_lwh": [
-        4.42,
-        1.8,
-        1.55
-      ],
-      "median_lwh_cyclist": [
-        1.901,
-        0.684,
-        1.769
-      ],
-      "in_table_cyclist": 1.0,
-      "n_cyclist": 30
-    },
-    "rule": "batch_rule_size"
-  },
-  {
     "lot": "lo5",
     "flag": false,
     "type": "L-NONE",

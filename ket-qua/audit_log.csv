@@ -20,3 +20,6 @@ lo6,s01f43,p2,Car,3,P2,Y,OK,nhe,batch,Y,"V3 xac minh sau dz=-0.52 (P1): day box 
 lo6,s02f34,p1,Car,3,P2,Y,OK,nhe,batch,Y,"V3 xac minh frame khac: sau dz=-0.52 Car khong con bay; kich thuoc giu nguyen, khong can sua XY."
 lo5,s01f18,p12,Pedestrian,3,P2,Y,OK,nhe,box,N,"V3 doi chung: Pedestrian that, khong phai box ma; dong y khong ha dz ca class (Ped n=6 sau drop)."
 lo5,s01f18,p31,Pedestrian,3,P2,Y,OK,nhe,box,N,"V3 xac minh them Pedestrian con lai: box hop le, khong co loi ca lo; lo5 giu L-NONE."
+lo4,s04f07,p22,Car,2,P3,Y,E3,chinh,lot,Y,"Box 2,85x1,42x1,32 m nhỏ hơn xe; điểm tràn đầu, đuôi, hai bên và nóc (view trên + bên). 106 điểm trong box, 343 khi phóng 1,16 (+224%). Box lệch nặng nhất."
+lo4,s03f52,p27,Car,2,P3,Y,E3,chinh,lot,Y,"Box 2,86x1,40x1,18 m nhỏ hơn xe; điểm tràn ra ngoài cả 3 chiều. 61 điểm, 175 khi phóng 1,16 (+187%). Box lệch nặng thứ 2."
+lo4,s02f27,p12,Car,2,P3,Y,E3,chinh,lot,Y,"Box 3,25x1,39x1,23 m nhỏ hơn xe; điểm tràn ra ngoài. 420 điểm, 655 khi phóng 1,16 (+56%). Box ngẫu nhiên random.seed(""Nhom30"")."
