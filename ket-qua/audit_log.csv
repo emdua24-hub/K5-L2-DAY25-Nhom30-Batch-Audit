@@ -16,3 +16,7 @@ lo2,s03f33,p2,Car,2,P2,Y,E2,chinh,box,Y,"frame khac: kiem tra dich ngang Car don
 lo2,s05f28,p4,Car,2,P2,Y,E2,chinh,box,Y,"frame khac: kiem tra dich ngang Car dong loat; thuoc lot Car da sua dx"
 lo2,s01f05,p3,Cyclist,2,P2,Y,E3,nang,box,N,"size 2.45x0.778x1.145m bat thuong; le le/khong dong loat, khong sua ca lo"
 lo2,s01f44,p6,Cyclist,2,P2,Y,E3,nang,box,N,"size 1.458x0.759x0.924m nho bat thuong; nghi le le, khong ket luan L-SIZE ca lo"
+lo6,s01f43,p2,Car,3,P2,Y,OK,nhe,batch,Y,"V3 xac minh sau dz=-0.52 (P1): day box cham mat dat, fit LiDAR; Car base median -1.75 (truoc -1.23)."
+lo6,s02f34,p1,Car,3,P2,Y,OK,nhe,batch,Y,"V3 xac minh frame khac: sau dz=-0.52 Car khong con bay; kich thuoc giu nguyen, khong can sua XY."
+lo5,s01f18,p12,Pedestrian,3,P2,Y,OK,nhe,box,N,"V3 doi chung: Pedestrian that, khong phai box ma; dong y khong ha dz ca class (Ped n=6 sau drop)."
+lo5,s01f18,p31,Pedestrian,3,P2,Y,OK,nhe,box,N,"V3 xac minh them Pedestrian con lai: box hop le, khong co loi ca lo; lo5 giu L-NONE."
