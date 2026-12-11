@@ -65,15 +65,9 @@
   },
   {
     "lot": "lo3",
-    "flag": true,
-    "type": "L-YAW",
-    "evidence": {
-      "cyclist_near_car": 17,
-      "opposite_gt_135deg": 7,
-      "rate": 0.412,
-      "note": "tin hieu, can xac nhan camera >=2 box/frame (dau xe phia -y)"
-    },
-    "rule": "batch_rule_yaw"
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
   },
   {
     "lot": "lo4",
