@@ -1,16 +1,18 @@
 # Quyết định cho 6 batch · Nhóm Nhom30
 
-> **BẢN NHÁP (P4, 16:55)**: điền xong sau QC, trước 17:25. Các ô `?` chờ kết quả sửa của lo1–lo4 và kết quả QC.
+Seed QC: `random.seed("Nhom30")` · lệnh: `python scripts/qc_sample.py draw data --group Nhom30 --fixed ket-qua --out ket-qua/qc.csv` · số box: 60 (lo1 9, lo2 10, lo3 9, lo4 10, lo5 12, lo6 10)
 
-Seed QC: `random.seed("Nhom30")` · lệnh: `python scripts/qc_sample.py draw data --group Nhom30 --fixed ket-qua --out ket-qua/qc.csv` · số box: ?
+Rút lại lúc 23:22 vì `lo1_fixed.json` được đẩy sau lần rút đầu; mẫu hiện tại khớp `lot_sha256` của 6 tệp cuối.
+
+**Cách chấm QC:** P4 chấm bằng số đo trên tệp cuối: số điểm LiDAR trong box (< 5 → E6), đáy box so với mặt đất quanh box (lệch > 0,3 m → E2; > 0,6 m → `nang`), kích thước so với Bảng 4.3 (→ E3). Chưa xem ảnh camera nên không bắt được E1, E4, E8. Từng box có số đo ở cột `note` của `qc.csv`.
 
 | Batch | Quyết định | Lỗi hàng loạt | Số lỗi `chinh` trong mẫu | Số lỗi `nang` | Nguyên nhân gốc | Số liệu |
 |---|---|---|---|---:|---|---|
-| lo1 | ? | `L-Z` (Cyclist) + `L-XY`, chờ sửa | ? | ? | ? | Trước sửa: đáy Cyclist +0,377 m so với mốc (n=69); Car lệch xy 0,263 m |
-| lo2 | ? | `L-SIZE` (Cyclist) + `L-XY`, chờ sửa | ? | ? | ? | Trước sửa: Cyclist 73,3% trong Bảng 4.3 (n=30); Car lệch xy 0,556 m |
-| lo3 | ? | `L-YAW`, chờ xác nhận bằng camera | ? | ? | ? | Trước sửa: 7/17 cặp Cyclist ngược hướng so với Car gần nhất (rate 0,412) |
-| lo4 | ? | `L-SIZE` (Car) + `L-Z` (Cyclist), chờ sửa | ? | ? | ? | Trước sửa: Car trung vị 3,54 × 1,49 × 1,27 m, 64,4% trong Bảng 4.3 (n=135); đáy Cyclist +0,421 m |
-| lo5 | Release (dự kiến) | `L-NONE`: cảnh báo ban đầu là do 3 box ma (E6), không phải lỗi cả lô | ? | ? | — | Xóa tổng cộng 5 box ma E6: P4 xóa 3 Pedestrian (pp_id 487, 611, 885; cây bị nhận là người); P1 tìm thêm 2 box ở vòng 3 (pp_id 634 Pedestrian, 368 Car) và P4 xóa nốt. Sau sửa: script không cảnh báo lo5 (`L-NONE`), 177 box; Pedestrian dài trung vị 0,98 → 0,91 m; người thật `s01f18:p12` được P1 xác minh OK. Lưu ý: Pedestrian chỉ còn n=6, script không xét được class này nữa |
-| lo6 | Release (dự kiến) | `L-Z` đã sửa `dz −0,52`; `L-XY` (Car) còn | ? | ? | — | Đáy Car −1,23 → −1,75 m (mốc −1,74), Cyclist −0,89 → −1,41 m (mốc −1,56). `L-XY` Car còn 0,372 m theo hướng x âm, giống lo1 và lo2, nên nghi lỗi chung của model hoặc sai số của cách đo |
+| lo1 | Rework | `L-XY` đã sửa (dx −0,40, dy +0,35); còn `L-Z` Cyclist | 1 | 3 | model | Đáy Cyclist sau sửa −1,18 so với mốc −1,56 (+0,38 m, n=69), lệch rõ so với lo2/lo5 (≈ mốc). QC: E2 lặp 4/9 box (> 30%), nghĩa là lỗi cả lô còn lại sau sửa |
+| lo2 | Release | `L-XY` Car, đã sửa dx −0,55 | 1 | 0 | — | L-XY hết sau sửa; P3 xác minh 2 box. L-SIZE Cyclist (73% trong Bảng 4.3) P2 mở 2 box thấy lỗi lẻ. QC 1/10 lỗi chính |
+| lo3 | Hold | `L-YAW` Cyclist, đã lật 7 box | 3 | 1 | model | L-YAW hết sau sửa (3/3 box xác nhận trên camera). Nhưng QC E2 3/9 box (> 30%) trong khi script không thấy L-Z cả lô; bằng chứng mâu thuẫn, cần xem camera |
+| lo4 | Hold | `L-SIZE` Car, đã phóng 1,16; còn `L-Z` Cyclist | 3 | 0 | model | Car sau sửa 4,11×1,72×1,48 m, L-SIZE hết. Cyclist vẫn +0,42 m (n=30), giống lo1 (+0,38) nên có thể là lỗi chung của model với Cyclist; QC E2 3/10 = 30%, đúng ngưỡng |
+| lo5 | Release | `L-NONE` (cảnh báo do box ma) | 1 | 1 | — | Xóa 5 box ma E6 → script L-NONE; QC 2/12 lỗi chính, rải rác |
+| lo6 | Hold | `L-Z` cả lô, đã sửa dz −0,52 | 1 | 4 | model | Đáy Car −1,23 → −1,75 (mốc −1,74). Nhưng QC E2 5/10 (4 `nang`, cả nổi lẫn chìm): một phép dz cho cả lô chưa khớp từng box. L-XY Car 0,37 m còn lại, giống lo1/lo2 |
 
-Luật quyết định nhóm dùng: giữ luật trong README. Quyết định áp cho lô sau sửa (`final_file`). Phép sửa làm lô tệ hơn thì hoàn tác. Bằng chứng mỏng hoặc mẫu QC dưới 8 box thì Hold. Lỗi lặp giống nhau ở nhiều lô của cùng model thì ghi vào báo cáo lỗi model và vẫn Release. Lỗi cả lô còn lại sau sửa thì Rework. Các trường hợp còn lại, kể cả còn lỗi lẻ, thì Release.
+Luật quyết định nhóm dùng: giữ luật trong README và gợi ý của `qc_sample.py summary` (một mã lặp > 30% mẫu → lỗi cả lô còn lại). Có một điểm đổi: khi QC và `batch_report_sau_sua.json` mâu thuẫn (lo3, lo6), hoặc lỗi còn lại có thể là lỗi chung của model (lo4), nhóm chọn Hold thay vì Rework, vì QC chấm bằng số đo chưa có camera xác nhận. lo1 chọn Rework vì cả script lẫn QC cùng chỉ ra L-Z Cyclist còn lại sau sửa.
