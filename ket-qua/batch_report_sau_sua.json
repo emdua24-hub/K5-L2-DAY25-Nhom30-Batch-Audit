@@ -4,9 +4,9 @@
     "flag": true,
     "type": "L-Z",
     "evidence": {
-      "median_base_car": -1.627,
-      "delta_vs_ref_car": 0.113,
-      "n_car": 141,
+      "median_base_car": -1.622,
+      "delta_vs_ref_car": 0.118,
+      "n_car": 142,
       "median_base_cyclist": -1.183,
       "delta_vs_ref_cyclist": 0.377,
       "n_cyclist": 69,
@@ -17,22 +17,14 @@
   {
     "lot": "lo1",
     "flag": true,
-    "type": "L-XY",
+    "type": "L-Z",
     "evidence": {
-      "median_xy_offset_car": [
-        -0.263,
-        -0.007
-      ],
-      "offset_mag_car": 0.263,
-      "n_car": 129,
-      "median_xy_offset_cyclist": [
-        -0.213,
-        0.24
-      ],
-      "offset_mag_cyclist": 0.321,
-      "n_cyclist": 65
+      "median_base_minus_ground_car": 0.077,
+      "n_car": 130,
+      "median_base_minus_ground_cyclist": 0.314,
+      "n_cyclist": 67
     },
-    "rule": "batch_rule_xy"
+    "rule": "batch_rule_ground"
   },
   {
     "lot": "lo2",

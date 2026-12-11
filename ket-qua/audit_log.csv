@@ -26,3 +26,7 @@ lo4,s02f27,p12,Car,2,P3,Y,E3,chinh,lot,Y,"Box 3,25x1,39x1,23 m nhỏ hơn xe; đ
 lo3,s01f33,p23,Cyclist,2,P3,Y,E1,nang,box,Y,"pp_id 802; camera: đầu xe đạp ngược mũi tên yaw. yaw 5,09 vs Car p7 1,49 (lệch 154°), 18,9 m, 126 điểm; trục box khớp điểm LiDAR nên là lật 180°"
 lo3,s01f33,p6,Cyclist,2,P3,Y,E1,nang,box,Y,"pp_id 882; camera: ngược hướng. yaw 2,90 vs Car p31 0,02 (lệch 165°), 35,5 m, 83 điểm"
 lo3,s03f45,p3,Cyclist,2,P3,Y,E1,nang,box,Y,"pp_id 957; box ngẫu nhiên random.seed(""Nhom30"") trong Cyclist <30 m; camera: ngược hướng. yaw 3,19 vs Car p39 6,26 (lệch 176°)"
+lo1,s01f29,p13,Cyclist,3,P3,Y,E7,chinh,lot,Y,"pp_id 46, 14,4 m; view trên: đám điểm lệch về −x,+y so với box ~0,4 m (đo: tâm điểm − tâm box = (−0,22; +0,36)). Xác nhận L-XY cả lô"
+lo1,s05f39,p24,Cyclist,3,P3,Y,E7,chinh,lot,Y,"pp_id 658, 10,6 m, frame khác; view trên: box lệch cùng hướng như s01f29:p13. Xác nhận L-XY cả lô"
+lo2,s03f33,p4,Car,3,P3,Y,E7,chinh,lot,Y,"Xác minh fix dx=−0,55 của P2: box gốc lệch về +x ~0,55 m so với đám điểm; trên lo2_fixed tâm điểm − tâm box Car trung vị còn 0,11 m. Giữ fix"
+lo2,s01f44,p20,Car,3,P3,Y,E7,chinh,lot,Y,"Xác minh fix lo2 ở frame khác: box gốc lệch về +x ~0,55 m giống s03f33:p4. Giữ fix"
