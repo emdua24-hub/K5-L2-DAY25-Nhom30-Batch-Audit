@@ -2,3 +2,6 @@ lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
 lo5,s01f18,p21,Pedestrian,2,P4,Y,E6,nang,box,Y,pp_id 487: model nhan cay thanh nguoi (xem camera); box dai >1.1m nen ca E2+E3; da xoa
 lo5,s02f33,p4,Pedestrian,2,P4,Y,E6,nang,box,Y,pp_id 611: model nhan cay thanh nguoi (xem camera); box dai >1.1m nen ca E2+E3; da xoa
 lo5,s05f19,p7,Pedestrian,2,P4,Y,E6,nang,box,Y,pp_id 885: model nhan cay thanh nguoi (xem camera); box dai >1.1m nen ca E2+E3; da xoa
+lo6,s03f57,p1,Car,2,P1,Y,E2,nang,batch,Y,"pp_id=39 view Front/Side thay day box bay lo lung ~0.5m tren mat duong; view Top dung lan xe -> xac nhan L-Z, khong sua L-XY"
+lo6,s04f47,p1,Car,2,P1,Y,E4,chinh,box,N,"pp_id=875 score=0.50 loi le sai class: vat that la xe may (Cyclist) nhung model gan Car; ghi phieu loi model T5"
+lo6,s01f56,p2,Cyclist,2,P1,Y,E6,chinh,box,N,"pp_id=612 loi le box ma: ve vao bui cay khong co Cyclist; ghi phieu loi model T5"

@@ -1,2 +1,3 @@
 lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
 lo5,box,Pedestrian,drop,s01f18:p21 s02f33:p4 s05f19:p7,3 box ma E6 (cay bi nhan la Pedestrian); loi le khong phai L-Z/L-SIZE ca class nen xoa tung box thay vi dz ca class,3,Ped n=10; median L 0.98; base -1.33; 7 E2 + 3 E3; lo5 co L-Z+L-SIZE,Ped n=7; median L 0.91; base -1.38; 4 E2 + 0 E3; lo5 L-NONE (Ped n<10 nen rule khong xet),chua - cho vong 3 (P2)
+lo6,batch,all,dz,-0.52,"Xac nhan L-Z toan lo (~+0.52m) qua script va view Side/Front s03f57:p1; khong sua L-XY",192,"Car base -1.23 (+0.51m); Cyclist -0.89 (+0.67m); 135 E2","Car base -1.75 (-0.01m); Cyclist -1.41 (+0.15m); 78 E2; het 2 co L-Z","chua - cho vong 3 (P2)"
