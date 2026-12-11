@@ -10,7 +10,7 @@ Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` (T6); kiêm tên tệp, 
 
 | Vòng | Lô | Việc |
 | --- | --- | --- |
-| 1 · Đọc báo cáo script | lo6 | |
+| 1 · Đọc báo cáo script | lo6 | Đọc `batch_report.json` + `flags.csv` của lo6: nghi `L-Z` (box nổi ~0,5 m), `L-XY` Car có thể là cảnh báo nhầm |
 | 2 · Mở box và sửa | lo5 | |
 | 3 · Xác minh sau sửa | lo3, lo4 | |
 
@@ -19,7 +19,7 @@ Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` (T6); kiêm tên tệp, 
 | Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
 | --- | --- | --- | --- |
 | T1 · Frame đo mốc đối chiếu | | | |
-| Lô của tôi ở vòng 1 (lo6) | | | |
+| Lô của tôi ở vòng 1 (lo6) | Nghi mạnh lỗi cả lô `L-Z`: cả lô bị nổi lên khoảng 0,5 m. Đây là lô lệch độ cao rõ nhất trong 6 lô. Cảnh báo `L-XY` của Car thì chưa tin, có thể là cảnh báo nhầm. | Hai quy tắc độc lập cùng chỉ ra `L-Z`. (1) So với mốc README: đáy box Car trung vị −1,23 m, cao hơn mốc −1,74 m là +0,51 m (n=128); Cyclist −0,89 m, cao hơn mốc −1,56 m là +0,67 m (n=59). (2) So với mặt đất quanh box: Car +0,518 m (n=117), Cyclist +0,555 m (n=56). Cả hai đều gấp đôi ngưỡng 0,25 m. Các lô khác thấp hơn nhiều: Car lo1 +0,113, lo4 +0,041, lo5 +0,143 (so mặt đất). `flags.csv`: 135/143 cảnh báo của lo6 là E2 (Car 91, Cyclist 40, Pedestrian 4), rải đều cả 6 frame (17–29 box mỗi frame). Lỗi lặp trên mọi class và mọi frame, nên là lỗi cả lô, không phải lỗi lẻ. Về `L-XY`: Car lệch 0,372 m, theo hướng x âm. lo1 (0,263 m) và lo2 (0,556 m) cũng lệch Car theo hướng x âm. Cyclist lo6 chỉ lệch 0,019 m. LiDAR chỉ quét được mặt xe hướng về cảm biến, nên tâm các điểm tự nhiên lệch khỏi tâm box. Vì vậy có thể đây là sai số của cách đo, hoặc lỗi chung của model, không riêng lo6. | Vòng 2 (P1): mở 3 box (2 Car E2 lệch nặng nhất + 1 Cyclist ngẫu nhiên, seed `Nhom30`), xem view bên và camera để xác nhận box nổi trên mặt đường. Nếu đúng thì sửa cả lô bằng `fix_lot.py --dz -0.5` (có thể −0,52 đến −0,55 theo số đo mặt đất), rồi chạy lại `batch_checks.py --fixed`: kỳ vọng độ lệch Car và Cyclist < 0,25 m và số E2 giảm mạnh. Chưa sửa `L-XY`. Nhờ P2 in thêm độ lệch x/y Car của lo3, lo4, lo5: nếu lô nào cũng lệch x âm cỡ đó thì `L-XY` là sai số của cách đo hoặc lỗi model, ghi vào báo cáo lỗi model, không sửa riêng lo6. Vòng 3 (P2): mở 2 box khác để xác minh sau sửa. |
 | Lô của tôi ở vòng 2 (lo5) | | | |
 | Lô của tôi ở vòng 3 (lo3, lo4) | | | |
 | Một cảnh báo của script mà tôi cho là nhầm | | | |
