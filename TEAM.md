@@ -1,7 +1,7 @@
 # TEAM · Day 25
 
-- Mã nhóm:
-- Lớp:
+- Mã nhóm: Nhom30
+- Lớp: K5-L2
 
 Mỗi người có một mã vai `P1` … `P5`; dùng đúng mã này trong mọi nhật ký. T4 có 3 vòng, sau mỗi vòng lô chuyển sang người kế tiếp, nên mỗi lô qua 3 người. `lo1` … `lo6` trong bảng là 6 lô; số lô trong ô là lô bạn phụ trách ở vòng đó.
 
@@ -11,7 +11,10 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| 2A202603108 | Đỗ Quang Tùng | P1 | Phụ trách hướng dẫn: `audit_plan.md` (T2), mã lỗi, luật quyết định, nguyên nhân gốc, `diagnosis.json`; kiêm nhắc giờ, đổi vòng |
+| 2A202603224 | Nguyễn Quốc Việt | P2 | Phụ trách script: `src/batch_checks.py`, `fix_lot.py`, `batch_report.json`, `script_note.md` (T3); giữ máy chung đủ 6 lô |
+| 2A202603047 | Đặng Thu Hương | P3 | Phụ trách nhật ký: `prelabel_report.md` (T1), `audit_log.csv`, `fix_log.csv`, ngân sách 40 lượt, `model_defect_report.md`, phiếu lỗi `tickets/TK-*.md` (T5) |
+| 2A202603135 | Phạm Huỳnh | P4 | Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` (T6); kiêm tên tệp, slide `present.pdf`, `group_report.md` |
 
 ## Chia vòng
 
@@ -41,10 +44,12 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | Vai trò | Thành viên |
 | --- | --- |
-| Phụ trách hướng dẫn: kế hoạch, mã lỗi, luật quyết định, nguyên nhân gốc | |
-| Phụ trách script: `batch_checks.py`, `fix_lot.py` | |
-| Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi | |
-| Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | |
-| Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | |
+| Phụ trách hướng dẫn: kế hoạch, mã lỗi, luật quyết định, nguyên nhân gốc | P1 · Đỗ Quang Tùng |
+| Phụ trách script: `batch_checks.py`, `fix_lot.py` | P2 · Nguyễn Quốc Việt |
+| Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi | P3 · Đặng Thu Hương |
+| Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | P4 · Phạm Huỳnh |
+| Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | Nhóm 4 người: P1 nhắc giờ, đổi vòng; P4 tên tệp, slide |
+
+**Máy giữ task CVAT (vòng 1):** P1 lo1, lo2 · P2 lo3, lo4 + máy chung đủ 6 lô · P3 lo5 · P4 lo6.
 
 Làm lô nào thì ngồi máy giữ task của lô đó; máy chung giữ đủ 6 lô (xem [RULES](RULES.md)). Mỗi người ghi một quyết định mình đã đổi sau khi mở box, đưa vào slide 4.
