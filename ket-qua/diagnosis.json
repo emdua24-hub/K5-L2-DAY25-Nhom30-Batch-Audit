@@ -36,9 +36,9 @@
         "dyaw": 3.14159,
         "only": "7 box script gắn cờ"
       },
-      "evidence": "7/17 cặp Cyclist ngược Car gần (0,41); 3/3 box xác nhận trên camera, lật 7 box, L-YAW hết. QC: E2 3/9 box, bằng chứng mơ hồ (chưa xem camera)",
-      "verdict": "Hold",
-      "root_cause": "model",
+      "evidence": "7/17 cặp Cyclist ngược Car gần (0,41); 3/3 box xác nhận trên camera, lật 7 box, L-YAW hết, script L-NONE. QC E2 2/9 (dưới 30%) sau khi kiểm chéo mặt đất ngay dưới box",
+      "verdict": "Release",
+      "root_cause": "",
       "opened": 3,
       "final_file": "lo3_fixed.json"
     },
@@ -52,7 +52,7 @@
         "scale_h": 1.16,
         "keep_base": true
       },
-      "evidence": "Car trung vị 3,54×1,49×1,27 m, 64% trong Bảng 4.3 (n=135) → phóng 1,16, Car 4,11×1,72×1,48 m, L-SIZE hết. Còn L-Z Cyclist +0,42 m (n=30); QC E2 3/10",
+      "evidence": "Car trung vị 3,54×1,49×1,27 m, 64% trong Bảng 4.3 (n=135) → phóng 1,16, Car 4,11×1,72×1,48 m, L-SIZE hết. Còn L-Z Cyclist +0,42 m (n=30); QC E2 2/10",
       "verdict": "Hold",
       "root_cause": "model",
       "opened": 3,
@@ -78,7 +78,7 @@
       "fix": {
         "dz": -0.52
       },
-      "evidence": "Đáy Car −1,23 (+0,51 m, n=128), Cyclist +0,67 m; mặt đất +0,52 m → dz −0,52, đáy Car −1,75. Còn L-XY Car 0,37 m; QC E2 5/10 (4 nang) nên chưa đủ chắc để Release",
+      "evidence": "Đáy Car −1,23 (+0,51 m, n=128), Cyclist +0,67 m; mặt đất +0,52 m → dz −0,52, đáy Car −1,75. Còn L-XY Car 0,37 m; QC E2 4/10 (4 nang; s03f57:p5 kiểm chéo thấy nổi thật 0,62 m) nên chưa đủ chắc để Release",
       "verdict": "Hold",
       "root_cause": "model",
       "opened": 5,

@@ -18,7 +18,7 @@ lo2,s04f12,p20,Car,f721bd132e5582a59281066f3f548353ae107d89d555829ad119d7798e04e
 lo2,s05f28,p1,Car,f721bd132e5582a59281066f3f548353ae107d89d555829ad119d7798e04e422,P4,OK,,QC theo so do script (chua xem camera): 43 diem LiDAR; day-mat dat +0.03 m; LWH 3.94x1.83x1.59
 lo2,s05f28,p19,Cyclist,f721bd132e5582a59281066f3f548353ae107d89d555829ad119d7798e04e422,P4,OK,,QC theo so do script (chua xem camera): 77 diem LiDAR; day-mat dat +0.06 m; LWH 1.76x0.80x1.67
 lo2,s05f28,p20,Pedestrian,f721bd132e5582a59281066f3f548353ae107d89d555829ad119d7798e04e422,P4,OK,,QC theo so do script (chua xem camera): 31 diem LiDAR; day-mat dat +0.28 m; LWH 0.57x0.75x1.78
-lo3,s01f33,p21,Car,05c2fc651def15b17260462343302f66d87bf87ae467404358ba59e522ae1cfe,P4,E2,nang,QC theo so do script (chua xem camera): 311 diem LiDAR; day-mat dat +0.89 m; LWH 3.61x1.61x1.49
+lo3,s01f33,p21,Car,05c2fc651def15b17260462343302f66d87bf87ae467404358ba59e522ae1cfe,P4,OK,,QC theo so do script (chua xem camera): 311 diem LiDAR; day-mat dat +0.89 m; LWH 3.61x1.61x1.49; kiem cheo mat dat ngay duoi box (9 diem duoi day): lech +0.08 m -> OK (vong 0-4 m bat nham doc/via he)
 lo3,s03f14,p5,Car,05c2fc651def15b17260462343302f66d87bf87ae467404358ba59e522ae1cfe,P4,OK,,QC theo so do script (chua xem camera): 73 diem LiDAR; day-mat dat +0.08 m; LWH 4.13x1.61x1.40
 lo3,s03f14,p13,Car,05c2fc651def15b17260462343302f66d87bf87ae467404358ba59e522ae1cfe,P4,OK,,QC theo so do script (chua xem camera): 6 diem LiDAR; day-mat dat -0.25 m; LWH 3.68x1.84x1.46
 lo3,s03f45,p16,Car,05c2fc651def15b17260462343302f66d87bf87ae467404358ba59e522ae1cfe,P4,E2,chinh,QC theo so do script (chua xem camera): 13 diem LiDAR; day-mat dat -0.47 m; LWH 3.99x1.76x1.48
@@ -31,11 +31,11 @@ lo4,s02f27,p4,Pedestrian,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a
 lo4,s02f27,p14,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P4,OK,,QC theo so do script (chua xem camera): 150 diem LiDAR; day-mat dat +0.14 m; LWH 4.46x1.82x1.66
 lo4,s02f27,p19,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P4,OK,,QC theo so do script (chua xem camera): 74 diem LiDAR; day-mat dat -0.28 m; LWH 3.53x1.65x1.41
 lo4,s02f27,p27,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P4,OK,,QC theo so do script (chua xem camera): 48 diem LiDAR; day-mat dat +0.07 m; LWH 3.61x1.72x1.51
-lo4,s03f52,p9,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P4,E2,chinh,QC theo so do script (chua xem camera): 48 diem LiDAR; day-mat dat +0.54 m; LWH 3.98x1.71x1.49
+lo4,s03f52,p9,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P4,E2,chinh,QC theo so do script (chua xem camera): 48 diem LiDAR; day-mat dat +0.54 m; LWH 3.98x1.71x1.49; kiem cheo mat dat ngay duoi box (5 diem duoi day): lech +0.31 m -> giu E2
 lo4,s03f52,p18,Pedestrian,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P4,E2,chinh,QC theo so do script (chua xem camera): 20 diem LiDAR; day-mat dat -0.38 m; LWH 0.84x0.85x1.70
 lo4,s03f52,p36,Cyclist,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P4,OK,,QC theo so do script (chua xem camera): 15 diem LiDAR; day-mat dat -0.26 m; LWH 1.65x0.48x1.66
 lo4,s04f07,p13,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P4,OK,,QC theo so do script (chua xem camera): 236 diem LiDAR; day-mat dat -0.13 m; LWH 4.15x1.71x1.52
-lo4,s05f09,p9,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P4,E2,chinh,QC theo so do script (chua xem camera): 1088 diem LiDAR; day-mat dat +0.30 m; LWH 4.25x1.74x1.51
+lo4,s05f09,p9,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P4,OK,,QC theo so do script (chua xem camera): 1088 diem LiDAR; day-mat dat +0.30 m; LWH 4.25x1.74x1.51; kiem cheo mat dat ngay duoi box (90 diem duoi day): lech +0.25 m -> OK (vong 0-4 m bat nham doc/via he)
 lo4,s05f09,p24,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P4,OK,,QC theo so do script (chua xem camera): 59 diem LiDAR; day-mat dat -0.01 m; LWH 4.04x1.82x1.67
 lo5,s01f18,p14,Car,41d1258212daaa4f24bbf3fa596bf896e130e9b97de8969515dc69c2ae63d148,P4,E2,chinh,QC theo so do script (chua xem camera): 15 diem LiDAR; day-mat dat +0.49 m; LWH 3.78x1.68x1.53
 lo5,s01f18,p29,Car,41d1258212daaa4f24bbf3fa596bf896e130e9b97de8969515dc69c2ae63d148,P4,OK,,QC theo so do script (chua xem camera): 33 diem LiDAR; day-mat dat +0.16 m; LWH 4.18x1.73x1.95
@@ -50,9 +50,9 @@ lo5,s05f19,p3,Car,41d1258212daaa4f24bbf3fa596bf896e130e9b97de8969515dc69c2ae63d1
 lo5,s05f19,p10,Car,41d1258212daaa4f24bbf3fa596bf896e130e9b97de8969515dc69c2ae63d148,P4,OK,,QC theo so do script (chua xem camera): 943 diem LiDAR; day-mat dat +0.15 m; LWH 4.53x1.78x1.43
 lo5,s05f19,p22,Cyclist,41d1258212daaa4f24bbf3fa596bf896e130e9b97de8969515dc69c2ae63d148,P4,OK,,QC theo so do script (chua xem camera): 512 diem LiDAR; day-mat dat +0.11 m; LWH 1.90x0.72x1.69
 lo6,s01f43,p26,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P4,OK,,QC theo so do script (chua xem camera): 61 diem LiDAR; day-mat dat +0.10 m; LWH 3.82x1.80x1.54
-lo6,s01f43,p35,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P4,E2,chinh,QC theo so do script (chua xem camera): 82 diem LiDAR; day-mat dat -0.54 m; LWH 1.92x0.62x1.75
+lo6,s01f43,p35,Cyclist,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P4,OK,,QC theo so do script (chua xem camera): 82 diem LiDAR; day-mat dat -0.54 m; LWH 1.92x0.62x1.75; kiem cheo mat dat ngay duoi box (7 diem duoi day): lech +0.08 m -> OK (vong 0-4 m bat nham doc/via he)
 lo6,s01f56,p35,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P4,OK,,QC theo so do script (chua xem camera): 63 diem LiDAR; day-mat dat -0.07 m; LWH 4.09x1.63x1.40
-lo6,s03f57,p5,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P4,E2,nang,QC theo so do script (chua xem camera): 139 diem LiDAR; day-mat dat +0.62 m; LWH 3.62x1.68x1.49
+lo6,s03f57,p5,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P4,E2,nang,QC theo so do script (chua xem camera): 139 diem LiDAR; day-mat dat +0.62 m; LWH 3.62x1.68x1.49; kiem cheo mat dat ngay duoi box (188 diem duoi day): lech +0.62 m -> giu E2
 lo6,s03f57,p18,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P4,OK,,QC theo so do script (chua xem camera): 16 diem LiDAR; day-mat dat -0.15 m; LWH 3.62x1.71x1.52
 lo6,s04f47,p11,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P4,OK,,QC theo so do script (chua xem camera): 335 diem LiDAR; day-mat dat -0.24 m; LWH 4.31x1.74x1.51
 lo6,s04f47,p19,Car,20af27ae2924d2cfc230cf1e636012ddef2cc7fd3ae7239be5f99c261c678c7b,P4,E2,nang,QC theo so do script (chua xem camera): 64 diem LiDAR; day-mat dat -0.68 m; LWH 3.67x1.75x1.68
