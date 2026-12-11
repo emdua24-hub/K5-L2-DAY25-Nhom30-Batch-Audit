@@ -19,7 +19,7 @@ Phụ trách nhật ký: `prelabel_report.md` (T1), `audit_log.csv`, `fix_log.cs
 | Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
 | --- | --- | --- | --- |
 | T1 · Frame đo mốc đối chiếu | | | |
-| Lô của tôi ở vòng 1 (lo5) | | | |
+| Lô của tôi ở vòng 1 (lo5) | Nghi lỗi chỉ ở Pedestrian, chưa đủ bằng chứng để gọi là lỗi cả lô. Hai cảnh báo `L-Z` và `L-SIZE` của script đều chỉ dựa trên Pedestrian, n=10. Nghiêng về `L-NONE` hoặc Hold. | Car có đáy box cao hơn mặt đất 0,143 m (n=114), Cyclist cao hơn 0,026 m (n=49), cả hai dưới ngưỡng 0,25 m. Car và Cyclist có 100 % box trong Bảng 4.3. Chỉ Pedestrian lệch: đáy box cao hơn mặt đất 0,494 m, 70 % box trong Bảng 4.3, chiều dài trung vị 0,982 m vượt mức tối đa 0,9 m. | Vòng 2 (P4) mở 2–3 box Pedestrian, xem view bên và camera xem box có lơ lửng hoặc quá dài không. So Pedestrian với các lô khác (ví dụ `lo2`: dài 0,72 m, 100 % trong Bảng 4.3). Báo P2 lọc cảnh báo theo n ≥ 10. |
 | Lô của tôi ở vòng 2 (lo3, lo4) | | | |
 | Lô của tôi ở vòng 3 (lo1, lo2) | | | |
 | Một cảnh báo của script mà tôi cho là nhầm | | | |
