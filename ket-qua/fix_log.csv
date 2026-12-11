@@ -1,1 +1,2 @@
-lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+﻿lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo2,lot,Car,dx,-0.55,"L-XY Car median offset [-0.554,-0.042] mag 0.556m (n=61) xac nhan CVAT dong loat; dich nguoc -0.55m theo x",82,"L-XY Car flag=Y (offset_mag_car 0.556, median_xy_offset_car [-0.554,-0.042])","L-XY Car flag cleared; con L-SIZE Cyclist in_table 0.733","s01f05:p4;s03f33:p2;s05f28:p4 (V3 can >=2 box Car khac)"

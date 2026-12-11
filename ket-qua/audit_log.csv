@@ -1,1 +1,9 @@
-lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+﻿lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo1,s01f29,p7,Cyclist,2,P2,Y,E2,nhe,box,N,"view ben/tren: check mat dat & diem LiDAR; ground khong bat co, chua du chung cu Z/XY dong loat"
+lo1,s01f59,p1,Cyclist,2,P2,Y,E2,nhe,box,N,"view ben/tren: so mat dat/diem LiDAR, khong thay lech dong loat ro"
+lo1,s01f29,p11,Car,2,P2,Y,E2,nhe,box,N,"Car doi chung: fit tuong doi, khong xac nhan L-Z/XY ca lo"
+lo2,s01f05,p4,Car,2,P2,Y,E3,chinh,box,Y,"view tren/ben: kiem tra dich ngang XY ~0.55m theo +x (evidence offset -0.554m); thuoc lot Car da sua dx"
+lo2,s03f33,p2,Car,2,P2,Y,E2,chinh,box,Y,"frame khac: kiem tra dich ngang Car dong loat; thuoc lot Car da sua dx"
+lo2,s05f28,p4,Car,2,P2,Y,E2,chinh,box,Y,"frame khac: kiem tra dich ngang Car dong loat; thuoc lot Car da sua dx"
+lo2,s01f05,p3,Cyclist,2,P2,Y,E3,nang,box,N,"size 2.45x0.778x1.145m bat thuong; le le/khong dong loat, khong sua ca lo"
+lo2,s01f44,p6,Cyclist,2,P2,Y,E3,nang,box,N,"size 1.458x0.759x0.924m nho bat thuong; nghi le le, khong ket luan L-SIZE ca lo"
