@@ -7,14 +7,14 @@ Mỗi người có một mã vai `P1` … `P5`; dùng đúng mã này trong mọ
 
 ## Thành viên
 
-Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu cột này với tên tệp báo cáo cá nhân.
+Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu cột này với tên tệp báo cáo cá nhân. `labkit` chỉ nhận MSSV toàn chữ số, nên nhóm ghi 5 số cuối (MSSV đầy đủ dạng `2A2026xxxxx`).
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| 2A202603108 | Đỗ Quang Tùng | P1 | Phụ trách hướng dẫn: `audit_plan.md` (T2), mã lỗi, luật quyết định, nguyên nhân gốc, `diagnosis.json`; kiêm nhắc giờ, đổi vòng |
-| 2A202603224 | Nguyễn Quốc Việt | P2 | Phụ trách script: `src/batch_checks.py`, `fix_lot.py`, `batch_report.json`, `script_note.md` (T3); giữ máy chung đủ 6 lô |
-| 2A202603047 | Đặng Thu Hương | P3 | Phụ trách nhật ký: `prelabel_report.md` (T1), `audit_log.csv`, `fix_log.csv`, ngân sách 40 lượt, `model_defect_report.md`, phiếu lỗi `tickets/TK-*.md` (T5) |
-| 2A202603135 | Phạm Huỳnh | P4 | Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` (T6); kiêm tên tệp, slide `present.pdf`, `group_report.md` |
+| 03108 | Đỗ Quang Tùng | P1 | Phụ trách hướng dẫn: `audit_plan.md` (T2), mã lỗi, luật quyết định, nguyên nhân gốc, `diagnosis.json`; kiêm nhắc giờ, đổi vòng |
+| 03224 | Nguyễn Quốc Việt | P2 | Phụ trách script: `src/batch_checks.py`, `fix_lot.py`, `batch_report.json`, `script_note.md` (T3); giữ máy chung đủ 6 lô |
+| 03047 | Đặng Thu Hương | P3 | Phụ trách nhật ký: `prelabel_report.md` (T1), `audit_log.csv`, `fix_log.csv`, ngân sách 40 lượt, `model_defect_report.md`, phiếu lỗi `tickets/TK-*.md` (T5) |
+| 03135 | Phạm Huỳnh | P4 | Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` (T6); kiêm tên tệp, slide `present.pdf`, `group_report.md` |
 
 ## Chia vòng
 
